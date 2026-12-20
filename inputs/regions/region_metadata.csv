@@ -1,0 +1,27 @@
+region_id,region,iho_mrgid,source_region_names,source_doi,geometry_license,simplification_degrees,polygon_area_km2,overlap_grid_cells
+south_china_sea,South China Sea,4332,South China Sea,https://doi.org/10.14284/323,https://creativecommons.org/licenses/by-nc-sa/4.0/,0,3322825.078342087,358
+gulf_of_mexico,Gulf of Mexico,4288,Gulf of Mexico,https://doi.org/10.14284/323,https://creativecommons.org/licenses/by-nc-sa/4.0/,0.002,1553358.1837512294,181
+north_sea,North Sea,2350,North Sea,https://doi.org/10.14284/323,https://creativecommons.org/licenses/by-nc-sa/4.0/,0.002,527327.1065932757,118
+black_sea,Black Sea,3319,Black Sea,https://doi.org/10.14284/323,https://creativecommons.org/licenses/by-nc-sa/4.0/,0.002,422656.65967590164,75
+mediterranean_sea,Mediterranean Sea,4279;4280;3314;3315;3322;3324;3346;3351;3363;3386,Mediterranean Sea - Western Basin; Mediterranean Sea - Eastern Basin; Adriatic Sea; Aegean Sea; Balearic (Iberian Sea); Alboran Sea; Strait of Gibraltar; Ionian Sea; Ligurian Sea; Tyrrhenian Sea,https://doi.org/10.14284/323,https://creativecommons.org/licenses/by-nc-sa/4.0/,0.002,2514286.679555532,353
+caribbean_sea,Caribbean Sea,4287,Caribbean Sea,https://doi.org/10.14284/323,https://creativecommons.org/licenses/by-nc-sa/4.0/,0.002,2820193.4571754197,301
+gulf_of_california,Gulf of California,4314,Gulf of California,https://doi.org/10.14284/323,https://creativecommons.org/licenses/by-nc-sa/4.0/,0.002,179235.69827626535,33
+gulf_of_alaska,Gulf of Alaska,4312,Gulf of Alaska,https://doi.org/10.14284/323,https://creativecommons.org/licenses/by-nc-sa/4.0/,0.002,417837.88688270154,112
+bering_sea,Bering Sea,4310,Bering Sea,https://doi.org/10.14284/323,https://creativecommons.org/licenses/by-nc-sa/4.0/,0.002,2350452.467791196,456
+chukchi_sea,Chukchi Sea,4257,Chukchi Sea,https://doi.org/10.14284/323,https://creativecommons.org/licenses/by-nc-sa/4.0/,0.002,349799.62665070937,127
+beaufort_sea,Beaufort Sea,4256,Beaufort Sea,https://doi.org/10.14284/323,https://creativecommons.org/licenses/by-nc-sa/4.0/,0.002,435895.78504632815,165
+barents_sea,Barents Sea,4247,Barentsz Sea,https://doi.org/10.14284/323,https://creativecommons.org/licenses/by-nc-sa/4.0/,0.002,1424741.7419651288,561
+kara_sea,Kara Sea,4246,Kara Sea,https://doi.org/10.14284/323,https://creativecommons.org/licenses/by-nc-sa/4.0/,0.002,907634.9992284318,506
+laptev_sea,Laptev Sea,4245,Laptev Sea,https://doi.org/10.14284/323,https://creativecommons.org/licenses/by-nc-sa/4.0/,0.002,520188.51557263365,343
+norwegian_sea,Norwegian Sea,2353,Norwegian Sea,https://doi.org/10.14284/323,https://creativecommons.org/licenses/by-nc-sa/4.0/,0.002,1451339.2498966772,388
+east_china_sea,East China Sea,4302,Eastern China Sea,https://doi.org/10.14284/323,https://creativecommons.org/licenses/by-nc-sa/4.0/,0.002,756053.0635036438,108
+yellow_sea,Yellow Sea,4303,Yellow Sea,https://doi.org/10.14284/323,https://creativecommons.org/licenses/by-nc-sa/4.0/,0.002,406573.22380021634,66
+gulf_of_thailand,Gulf of Thailand,4334,Gulf of Thailand,https://doi.org/10.14284/323,https://creativecommons.org/licenses/by-nc-sa/4.0/,0.002,294164.156137895,43
+japan_sea,Sea of Japan,4307,Japan Sea,https://doi.org/10.14284/323,https://creativecommons.org/licenses/by-nc-sa/4.0/,0.002,1064046.618605263,166
+okhotsk_sea,Sea of Okhotsk,4309,Sea of Okhotsk,https://doi.org/10.14284/323,https://creativecommons.org/licenses/by-nc-sa/4.0/,0.002,1619108.590378454,290
+bay_of_bengal,Bay of Bengal,4273,Bay of Bengal,https://doi.org/10.14284/323,https://creativecommons.org/licenses/by-nc-sa/4.0/,0.002,2181528.885094108,241
+arabian_sea,Arabian Sea,4268,Arabian Sea,https://doi.org/10.14284/323,https://creativecommons.org/licenses/by-nc-sa/4.0/,0.002,4191448.0003644396,412
+persian_gulf,Persian Gulf,4266,Persian Gulf,https://doi.org/10.14284/323,https://creativecommons.org/licenses/by-nc-sa/4.0/,0.002,242711.8343715217,47
+red_sea,Red Sea,4264,Red Sea,https://doi.org/10.14284/323,https://creativecommons.org/licenses/by-nc-sa/4.0/,0.002,445314.4851040945,67
+gulf_of_aden,Gulf of Aden,4265,Gulf of Aden,https://doi.org/10.14284/323,https://creativecommons.org/licenses/by-nc-sa/4.0/,0.002,260545.82799335752,38
+gulf_of_guinea,Gulf of Guinea,4286,Gulf of Guinea,https://doi.org/10.14284/323,https://creativecommons.org/licenses/by-nc-sa/4.0/,0.002,744901.6573624545,94

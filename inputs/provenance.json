@@ -1,0 +1,45 @@
+{
+  "source_files": {
+    "GOcean_CH4.xlsx_sha256": "4c11977448736180db52492a81a96f8c050aa1e53442ac1b2df04b61de129cee",
+    "original_GOcean_CH4_Flux.xlsx_sha256": "794ef2d76df790bd58abbe09299c903e7025535865f33f5b8c8159ed68f97e5a",
+    "archive": "regional_v2 fixed-input 24-member yearly diffusion reconstruction",
+    "source_hashes": {
+      "grid_data.csv": "17a3c2c70224ccee6ce65390e998711bdb8a015906d3e4545530d4ea876133c6",
+      "prediction_grid.parquet": "40e96293f8ecb8e3f99bb8c641a553d52c0c21ca66f3f0677cd46ba788e39d50",
+      "sediment_flux_ensemble.npy": "7a512e0b72f16b4ff559c405d73c8791a576d471a06908110c78e275264edbae",
+      "airsea_monthly_ensemble.npy": "2ccb13da3a4b7cc9e80b9d13c4802ee11cb8daf88e5f1d1fc15079dc934b29c3",
+      "scs_flux_atlas_10min.csv": "ecb7df38d578ccd0a777fdcc7eb1761a2e9f4c9951b0bdedca7bc0ba496b7b70"
+    },
+    "archived_year_days": 365.26666666666665
+  },
+  "preprocessing": "Harris shelf/slope and IHO boundaries at native GEBCO 15 arc-second pixel centers. GEBCO elevation < 0, valid elevation and TID != 0 define the global wet mask. Slope receives priority at overlapping habitat boundaries. Within-grid native area fractions multiply each archived 1-degree wet area. The SCS replaces only the IHO share of a boundary cell. Exact regional native areas and fluxes are summed independently.",
+  "sources": {
+    "geomorphology": "Harris et al. (2014), doi:10.1016/j.margeo.2014.01.011",
+    "habitat_service": "UNEP-WCMC Oceanplus Geomorphology MapServer layers 14 and 24",
+    "ocean_mask": "GEBCO 2025 elevation and TID",
+    "sha256": {
+      "harris_global_shelf.geojson": "532e21a5122b1d09482b598157d62c1eb0ab1330918a1d49f729c570d2ecb87b",
+      "harris_global_slope.geojson": "a8ae1d24a91271286209b572b55afca9fcccb6a65f3c813849fe71a5980645dd",
+      "iho_south_china_sea.geojson": "5f6a70a97b04c5cfaee8d008e9df634182921df6ad2e5016b426645040453d5c",
+      "prediction_grid.parquet": "40e96293f8ecb8e3f99bb8c641a553d52c0c21ca66f3f0677cd46ba788e39d50",
+      "scs_flux_atlas_10min.csv": "ecb7df38d578ccd0a777fdcc7eb1761a2e9f4c9951b0bdedca7bc0ba496b7b70"
+    }
+  },
+  "release_inputs_doi": {
+    "slope_seep_budget": "10.1038/ngeo1926",
+    "geomorphic_slope": "10.1016/j.margeo.2014.01.011",
+    "shelf_budget": "10.1016/0045-6535(93)90442-8"
+  },
+  "domain": {
+    "mask": "The Caspian component was removed before integration. The model inputs contain the retained cells only.",
+    "initial_cells": 46077,
+    "removed_cells": 128,
+    "ocean_cells": 45949,
+    "valid_air_cells": 29173,
+    "masked_component_seed_center_lon_lat": [
+      50.5,
+      43.5
+    ],
+    "connectivity": "four-neighbour on the one-degree grid"
+  }
+}

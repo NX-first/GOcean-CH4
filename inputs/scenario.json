@@ -1,0 +1,16 @@
+{
+  "shelf_area_km2": 32242544.708,
+  "slope_area_km2": 19693306.92104635,
+  "shelf_bounds_Tg_CH4_yr": [
+    8.0,
+    65.0
+  ],
+  "slope_nominal_Tg_CH4_yr": 26.71107410491257,
+  "slope_multiplier_min_mode_max": [
+    0.5,
+    1.0,
+    2.0
+  ],
+  "draws_per_scenario": 100000,
+  "seed": 927
+}
