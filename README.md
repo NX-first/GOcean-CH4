@@ -2,11 +2,11 @@
 
 This package reproduces the R4 sediment-water and sea-air methane budgets and the combined seafloor release estimates in Table 1. It includes the Python source, prepared training observations, monthly forcing, habitat areas, spatial weights, archived model fields and numerical checks. The Caspian Sea is excluded.
 
-**For Table 1**, open `expected/table1.csv` or run the quick calculation below. **To train the models**, run the full refit. Both routes recompute the budgets, spatial support, hotspot ranking and uncertainty estimates.
+**For Table 1**, open [expected/table1.csv](expected/table1.csv) or run the quick calculation below. **To train the models**, run the full refit. Both routes recompute the budgets, spatial support, hotspot ranking and uncertainty estimates.
 
 ## 1. Install
 
-Extract the entire ZIP. Open a terminal in the folder containing this README and `run_model.py`. The tested environment uses 64-bit Python 3.13.14 on Windows. The pinned packages are listed in `requirements.txt`. Installation needs access to the package index or a local wheel archive. The model runs offline after installation.
+Extract the entire ZIP. Open a terminal in the folder containing this README and `run_model.py`. The tested environment uses 64-bit Python 3.13.14 on Windows. The pinned packages are listed in [requirements.txt](requirements.txt). Installation needs access to the package index or a local wheel archive. The model runs offline after installation.
 
 Windows PowerShell
 
@@ -78,7 +78,7 @@ The two global interfaces have different domains and were reconstructed independ
 | `scenario_used.json`, `summary.json` | Applied parameters, run mode, annual totals and verification status |
 | `annual_members.npz`, `regional/` | Refit-only annual ensemble, regional fields, fitted profiles, source cores and support diagnostics |
 
-See `DATA_GUIDE.md` for variables, units, sources and limits. The global module (`baseline/README.md`) and regional module (`regional/README.md`) give their training methods and standalone commands.
+See [DATA_GUIDE.md](DATA_GUIDE.md) for variables, units, sources and limits. The [global module](baseline/README.md) and [regional module](regional/README.md) give their training methods and standalone commands.
 
 ## 5. Model design and interpretation
 
@@ -90,7 +90,7 @@ See `DATA_GUIDE.md` for variables, units, sources and limits. The global module 
 
 ## 6. Change a scenario
 
-Copy `inputs/scenario.json` to `experiment.json` in the package root. Edit the shelf limits, global slope input, multiplier bounds, area denominators, draw count or seed. The first shelf bound also defines the fixed mapped release.
+Copy [inputs/scenario.json](inputs/scenario.json) to `experiment.json` in the package root. Edit the shelf limits, global slope input, multiplier bounds, area denominators, draw count or seed. The first shelf bound also defines the fixed mapped release.
 
 ```bash
 python run_model.py --scenario experiment.json --output experiment
